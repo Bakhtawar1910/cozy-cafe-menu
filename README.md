@@ -20,56 +20,8 @@ This project is a showcase of my fundamental front-end development skills. It fo
 
 ---
 
-## 🏁 How to Get This Live on Your GitHub
-
-Follow these steps to upload your project and host it for free using **GitHub Pages**.
-
-### Step 1: Initialize Your Repository
-1. Open your terminal in the `cafe-menu` project folder.
-2. Initialize git:
-   ```bash
-   git init
-   ```
-3. Add all your files:
-   ```bash
-   git add .
-   ```
-4. Commit your changes:
-   ```bash
-   git commit -m "Initial commit: Professional Cafe Menu"
-   ```
-
-### Step 2: Create a Repository on GitHub
-1. Go to your [GitHub account](https://github.com/).
-2. Click the **+** icon in the top right and select **New repository**.
-3. Name it `cozy-cafe-menu` and keep it Public.
-4. Click **Create repository**.
-
-### Step 3: Link and Push Your Code
-Copy the commands provided by GitHub (under "…or push an existing repository from the command line") and run them in your terminal:
-```bash
-git remote add origin https://github.com/YOUR_USERNAME/cozy-cafe-menu.git
-git branch -M main
-git push -u origin main
-```
-*(Replace `YOUR_USERNAME` with your actual GitHub username)*
+## 🔗 Live Demo
+View the live project here: **[Live Menu Preview](https://BAKHTAWAR1910.github.io/cozy-cafe-menu/)**
 
 ---
-
-## 🌍 How to Make It Live (GitHub Pages)
-
-Once your code is on GitHub, follow these steps to see it in your browser:
-
-1. In your GitHub repository, click on the **Settings** tab.
-2. On the left sidebar, click **Pages**.
-3. Under **Build and deployment** > **Branch**, select `main` and click **Save**.
-4. Wait a few minutes! GitHub will provide a link like: `https://YOUR_USERNAME.github.io/cozy-cafe-menu/`.
-
----
-
-## 📷 Screenshots
-*Feel free to add a screenshot of your beautiful menu here!*
-
----
-
-Designed with ❤️ by [Your Name]
+Designed with ❤️ by [Bakhtawar1910]
